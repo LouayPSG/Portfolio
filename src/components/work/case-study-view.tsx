@@ -140,16 +140,28 @@ export function CaseStudyView({ slug }: { slug: string }) {
 
       <div className="container-page">
         <dl className="mt-10 grid gap-px overflow-hidden rounded-md border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
-          {project.record.map((entry) => (
-            <div key={entry.label} className="space-y-2 bg-canvas p-4">
-              <dt className="font-mono text-[9px] uppercase tracking-[0.16em] text-fg-muted">
-                {entry.label}
-              </dt>
-              <dd className="font-mono text-[11px] uppercase leading-relaxed tracking-[0.1em] text-fg">
-                {entry.value}
-              </dd>
-            </div>
-          ))}
+          {project.record.map((entry, index) => {
+            const oddOnLarge = project.record.length % 3 === 1;
+
+            return (
+              <div
+                key={entry.label}
+                className={cn(
+                  "space-y-2 bg-canvas p-4",
+                  oddOnLarge &&
+                    index === project.record.length - 1 &&
+                    "sm:col-span-2 lg:col-span-3",
+                )}
+              >
+                <dt className="font-mono text-[9px] uppercase tracking-[0.16em] text-fg-muted">
+                  {entry.label}
+                </dt>
+                <dd className="font-mono text-[11px] uppercase leading-relaxed tracking-[0.1em] text-fg">
+                  {entry.value}
+                </dd>
+              </div>
+            );
+          })}
         </dl>
 
         <p className="mt-4 border-l border-line-strong pl-4 text-xs leading-relaxed text-fg-muted lg:hidden">

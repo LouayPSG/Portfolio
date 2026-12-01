@@ -147,6 +147,17 @@ are fabricated. Phase 3.1 recorded the CV review: education dates (Licence
 reservation case study records the WhatsApp chatbot and Power BI dashboards as
 delivered, with no screenshots available.
 
+Phase 3.3 used the supplied CV as second-source evidence. Added to the Journey
+experience track: the 2026 final-year project at B2M-IT and the current Carthage
+Land role (May 2026 – present), with a per-entry badge replacing the
+internship-only label. SECADENORD now records the dataset analysis, Power BI
+dashboards, and Excel automation. The reservation case study gains a `Context`
+row naming B2M-IT and pins Angular 17. MySQL was added to the querying stack.
+The CV's LinkedIn URL is not published: LinkedIn blocks automated verification,
+so the exact handle could not be confirmed. `NMC` remains withheld even though
+the CV lists a marketing role there, because the role does not grant permission
+to publish the commercial work.
+
 Verified locally with ESLint, `tsc --noEmit`, a production build, and headless
 Chromium at 1440 / 1024 / 768 / 390 / 320, including focus-trap, menu dismissal,
 contents-panel, clipboard, and contrast checks. No commit, push, or deployment is

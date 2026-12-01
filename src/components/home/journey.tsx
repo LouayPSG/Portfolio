@@ -59,9 +59,9 @@ export function Journey() {
                           >
                             {entry.period}
                           </span>
-                          {entry.highlight ? (
+                          {entry.badge ? (
                             <span className="rounded-full border border-accent/40 px-2 py-0.5 font-mono text-[8px] uppercase tracking-[0.14em] text-accent">
-                              Verified internship
+                              {entry.badge}
                             </span>
                           ) : null}
                         </div>

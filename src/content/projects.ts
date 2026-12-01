@@ -64,9 +64,10 @@ export const projects: Project[] = [
     visual: "reservation",
     record: [
       { label: "Status", value: "Final-year academic project — completed" },
-      { label: "Stack", value: "Angular · Spring Boot 3.2.5 · Java 17 · PostgreSQL · JWT" },
+      { label: "Context", value: "Final-year project at B2M-IT" },
+      { label: "Stack", value: "Angular 17 · Spring Boot 3.2.5 · Java 17 · PostgreSQL · JWT" },
       { label: "Core delivery", value: "Reservations · Services · Time slots · Waiting queue · Reviews" },
-      { label: "Also delivered", value: "WhatsApp chatbot · Power BI dashboards" },
+      { label: "Also delivered", value: "WhatsApp chatbot (Python) · Power BI dashboards" },
       { label: "Repository", value: "Not public" },
       { label: "Evidence", value: "Visual interpretation only — no screenshots published" },
     ],
@@ -91,7 +92,7 @@ export const projects: Project[] = [
           title: "Context",
           state: "documented",
           body: [
-            "The project was completed as part of my studies in business intelligence. The setting was academic, but the subject was operational: a service business that takes bookings against fixed time slots and has to manage demand that does not always fit.",
+            "The project was completed as part of my studies in business intelligence, during a final-year project at B2M-IT. The setting was academic, but the subject was operational: a service business that takes bookings against fixed time slots and has to manage demand that does not always fit.",
           ],
         },
         {
@@ -150,7 +151,7 @@ export const projects: Project[] = [
           title: "Current status",
           state: "documented",
           body: [
-            "Final-year academic project: completed.",
+            "Final-year academic project: completed, hosted at B2M-IT.",
             "No public repository, no screenshots, and no demo are published. The WhatsApp chatbot and Power BI dashboards were delivered, but no screenshots of them are available for publication, so their evidence remains missing here.",
             "The visual on this page is an illustrative interpretation of a booking calendar, not a screenshot of the product.",
           ],

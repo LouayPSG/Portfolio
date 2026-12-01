@@ -18,6 +18,7 @@ export type JourneyEntry = {
   organisation: string;
   note?: string;
   highlight?: boolean;
+  badge?: string;
 };
 
 export type JourneyTrack = {
@@ -64,7 +65,7 @@ export const expertise: readonly ExpertiseGroup[] = [
     id: "data",
     label: "Data & Querying",
     note: "Shaping and querying the data before it becomes a visual.",
-    tools: ["SQL", "PostgreSQL", "Relational modelling", "Data preparation"],
+    tools: ["SQL", "PostgreSQL", "MySQL", "Relational modelling", "Data preparation"],
   },
   {
     id: "analysis",
@@ -123,13 +124,28 @@ export const journey: readonly JourneyTrack[] = [
         period: "June 2025",
         title: "Data reporting intern",
         organisation: "SECADENORD",
-        note: "One month. Excel and Power BI reporting on water distributed from dams and on STEG electricity bills.",
+        note: "One month. Analysis of water-distribution datasets, Power BI dashboards for operational indicators, and Excel report automation. Also covered STEG electricity bills.",
         highlight: true,
+        badge: "Verified internship",
       },
       {
         period: "2025 — 2026",
         title: "Marketing & Events Manager",
-        organisation: "Junior Entreprise",
+        organisation: "NMC Junior Entreprise",
+      },
+      {
+        period: "2026",
+        title: "BI & full-stack development",
+        organisation: "B2M-IT",
+        note: "Reservation management application, PostgreSQL database design, and a Python WhatsApp chatbot.",
+        highlight: true,
+        badge: "Final-year project",
+      },
+      {
+        period: "May 2026 — present",
+        title: "Ride operator",
+        organisation: "Carthage Land",
+        note: "Visitor reception and flow management under safety procedures.",
       },
     ],
   },
@@ -139,9 +155,9 @@ export const about = {
   intro:
     "My work sits on the path from raw data to a decision: cleaning and modelling it, querying it, and presenting it in a form someone can actually use.",
   paragraphs: [
-    "My background is in business intelligence. I completed a Licence in Business Intelligence at FSEGN and I am now in the first year of the Professional Master in ISIC, also at FSEGN. The tools I use most are Power BI, SQL, Excel, Python, and Git/GitHub.",
+    "My background is in business intelligence. I completed a Licence in Business Intelligence at FSEGN in 2026 and I am now in the first year of the Professional Master in ISIC, also at FSEGN. The tools I use most are Power BI, SQL, Excel, Python, and Git/GitHub.",
     "I am most interested in the part before the chart: how raw data is captured, cleaned, modelled, and queried, and how that groundwork decides whether a dashboard can be trusted. I also explore AI-assisted analysis, where an agent helps move from a question to a query, as long as the result stays inspectable. Arabic is my native language; I speak fluent French, English at a professional working level, and basic Spanish.",
-    "In June 2025 I spent one month at SECADENORD, producing Excel and Power BI reporting on water distributed from dams and on STEG electricity bills.",
+    "In June 2025 I spent one month at SECADENORD, analysing water-distribution datasets and producing Power BI dashboards for operational indicators. In 2026 I completed my final-year project at B2M-IT, building a reservation platform and a WhatsApp chatbot. I currently work at Carthage Land while continuing the master.",
     "I would rather present a small, verified body of work than a large, decorated one. This site follows that rule: statuses are real, planned features are labelled, and nothing is shown as delivered before it exists.",
   ],
   facts: [
