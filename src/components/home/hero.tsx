@@ -91,7 +91,7 @@ export function Hero() {
             </div>
 
             <p className="font-mono text-[10px] uppercase leading-relaxed tracking-[0.14em] text-fg-muted">
-              Portfolio in development — every status on this site is real.
+              {site.location} — working in French, English, and Arabic.
             </p>
           </div>
         </div>

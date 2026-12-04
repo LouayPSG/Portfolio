@@ -9,8 +9,8 @@ export function SiteFooter() {
         <div className="space-y-3">
           <p className="font-display text-lg text-fg">{site.name}</p>
           <p className="max-w-sm text-sm leading-relaxed text-fg-muted">
-            {site.role}. Portfolio in active development — case studies are
-            published only when their evidence is verified.
+            {site.role}. Case studies are published only when their evidence is
+            verified.
           </p>
         </div>
 
@@ -48,7 +48,7 @@ export function SiteFooter() {
 
       <div className="border-t border-line">
         <div className="container-page flex flex-col gap-2 py-6 font-mono text-[10px] uppercase tracking-[0.16em] text-fg-muted sm:flex-row sm:items-center sm:justify-between">
-          <p>{site.name} — Portfolio in development</p>
+          <p>{site.name} — {site.location}</p>
           <p>Business Intelligence &amp; Data Analytics</p>
         </div>
       </div>

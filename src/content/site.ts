@@ -10,6 +10,7 @@ export const site = {
   promise:
     "I turn business questions into data models, dashboards, and practical tools.",
   email: "calouay4@gmail.com",
+  location: "Tunis, Tunisia",
   locale: "en",
   nav: [
     { label: "Work", href: "/#work", section: "work" },
@@ -22,6 +23,7 @@ export const site = {
   role: string;
   promise: string;
   email: string;
+  location: string;
   locale: string;
   nav: readonly NavItem[];
 };
