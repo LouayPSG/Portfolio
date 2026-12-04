@@ -37,6 +37,39 @@ export function SiteFooter() {
               </li>
             </ul>
           </nav>
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-2 md:justify-end">
+            <a
+              href={site.linkedin}
+              target="_blank"
+              rel="me noopener noreferrer"
+              className="inline-block py-1 font-mono text-[11px] uppercase tracking-[0.16em] text-fg-muted transition-colors hover:text-accent"
+            >
+              LinkedIn
+            </a>
+            <a
+              href={site.github}
+              target="_blank"
+              rel="me noopener noreferrer"
+              className="inline-block py-1 font-mono text-[11px] uppercase tracking-[0.16em] text-fg-muted transition-colors hover:text-accent"
+            >
+              GitHub
+            </a>
+            <a
+              href={site.cv.en}
+              download
+              className="inline-block py-1 font-mono text-[11px] uppercase tracking-[0.16em] text-fg-muted transition-colors hover:text-accent"
+            >
+              CV (EN)
+            </a>
+            <a
+              href={site.cv.fr}
+              download
+              lang="fr"
+              className="inline-block py-1 font-mono text-[11px] uppercase tracking-[0.16em] text-fg-muted transition-colors hover:text-accent"
+            >
+              CV (FR)
+            </a>
+          </div>
           <a
             href={`mailto:${site.email}`}
             className="inline-block py-1 font-mono text-xs text-fg underline decoration-line-strong underline-offset-4 transition-colors hover:text-accent hover:decoration-accent"

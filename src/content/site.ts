@@ -11,6 +11,13 @@ export const site = {
     "I turn business questions into data models, dashboards, and practical tools.",
   email: "calouay4@gmail.com",
   location: "Tunis, Tunisia",
+  phone: "+216 54 323 673",
+  linkedin: "https://www.linkedin.com/in/louay23-ben03-ali03",
+  github: "https://github.com/LouayPSG",
+  cv: {
+    en: "/cv/louay-ben-ali-cv-en.pdf",
+    fr: "/cv/louay-ben-ali-cv-fr.pdf",
+  },
   locale: "en",
   nav: [
     { label: "Work", href: "/#work", section: "work" },
@@ -24,6 +31,10 @@ export const site = {
   promise: string;
   email: string;
   location: string;
+  phone: string;
+  linkedin: string;
+  github: string;
+  cv: { readonly en: string; readonly fr: string };
   locale: string;
   nav: readonly NavItem[];
 };

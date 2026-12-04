@@ -57,6 +57,36 @@ export function ContactSection() {
               </div>
             </Reveal>
 
+            <Reveal delay={0.12}>
+              <div className="flex flex-wrap gap-3">
+                <a
+                  href={site.cv.en}
+                  download
+                  className="inline-flex items-center gap-2 rounded-full bg-accent px-5 py-2.5 font-mono text-[11px] uppercase tracking-[0.14em] text-paper-fg transition-colors hover:bg-[#d6ff86]"
+                >
+                  Download CV
+                  <ArrowUpRight aria-hidden="true" size={14} />
+                </a>
+                <a
+                  href={site.cv.fr}
+                  download
+                  lang="fr"
+                  className="inline-flex items-center gap-2 rounded-full border border-line-strong px-5 py-2.5 font-mono text-[11px] uppercase tracking-[0.14em] text-fg transition-colors hover:border-accent hover:text-accent"
+                >
+                  CV français
+                </a>
+                <a
+                  href={site.linkedin}
+                  target="_blank"
+                  rel="me noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full border border-line-strong px-5 py-2.5 font-mono text-[11px] uppercase tracking-[0.14em] text-fg transition-colors hover:border-accent hover:text-accent"
+                >
+                  LinkedIn
+                  <ArrowUpRight aria-hidden="true" size={14} />
+                </a>
+              </div>
+            </Reveal>
+
             <Reveal delay={0.15}>
               <dl className="grid max-w-md grid-cols-2 gap-px overflow-hidden rounded-md border border-line bg-line">
                 <div className="space-y-1 bg-canvas p-4">
