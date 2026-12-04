@@ -157,16 +157,25 @@ are fabricated. Phase 3.1 recorded the CV review: education dates (Licence
 reservation case study records the WhatsApp chatbot and Power BI dashboards as
 delivered, with no screenshots available.
 
-Phase 3.3 used the supplied CV as second-source evidence. Added to the Journey
-experience track: the 2026 final-year project at B2M-IT and the current Carthage
-Land role (May 2026 – present), with a per-entry badge replacing the
-internship-only label. SECADENORD now records the dataset analysis, Power BI
-dashboards, and Excel automation. The reservation case study gains a `Context`
-row naming B2M-IT and pins Angular 17. MySQL was added to the querying stack.
-The CV's LinkedIn URL is not published: LinkedIn blocks automated verification,
-so the exact handle could not be confirmed. `NMC` remains withheld even though
-the CV lists a marketing role there, because the role does not grant permission
-to publish the commercial work.
+Phase 3.3 used the supplied CV as second-source evidence and later replaced it
+with the current LaTeX CV, which supersedes the earlier PDF. The Journey
+experience track was rebuilt from it: Mission Officer at Junior Entreprise
+Tunisie, Project Consultant at NMC (2023–2025), the children's activity
+supervisor role (2021–2023), the 2026 final-year project at B2M-IT, and the
+SECADENORD internship with its dataset analysis, Power BI dashboards, and Excel
+automation. A per-entry badge replaced the internship-only label.
+
+Roles outside the professional field are deliberately excluded: the site is a
+business-intelligence portfolio, so unrelated employment is not listed.
+The reservation case study gains a `Context` row naming B2M-IT and pins Angular
+17. Skills were corrected against the CV (DuckDB, PHP, Angular 17, MySQL).
+
+Both CVs are published under `public/cv/`. The LinkedIn handle comes from the
+profile the owner supplied and was corroborated publicly; the LaTeX source
+still carries a different handle and should be corrected there. `NMC` the
+project remains withheld even though the CV lists a junior-enterprise role
+there, because the role does not grant permission to publish the commercial
+work.
 
 Verified locally with ESLint, `tsc --noEmit`, a production build, and headless
 Chromium at 1440 / 1024 / 768 / 390 / 320, including focus-trap, menu dismissal,
