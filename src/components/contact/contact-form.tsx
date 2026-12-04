@@ -105,7 +105,7 @@ export function ContactForm() {
     return (
       <div role="status" className="rounded-lg border border-accent/40 bg-surface p-6">
         <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-accent">
-          Message ready
+          Message sent
         </p>
         <p className="mt-3 text-sm leading-relaxed text-fg-muted">
           Thank you — your message has been submitted. I will reply to the
