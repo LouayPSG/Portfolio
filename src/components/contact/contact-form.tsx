@@ -185,6 +185,12 @@ export function ContactForm() {
       </div>
 
       <input
+        type="hidden"
+        name="subject"
+        defaultValue="Portfolio — new message from {{ name }}"
+      />
+
+      <input
         type="text"
         name="company"
         tabIndex={-1}

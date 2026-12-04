@@ -107,6 +107,16 @@ stored in the browser. While the variable is empty, the page shows an email
 fallback and never claims a message was sent. Client-side validation covers
 name, email, and message; a hidden honeypot field filters basic bots.
 
+Submissions send a hidden `subject` field (`Portfolio — new message from
+{{ name }}`), so notifications in the inbox are titled by sender. Formspree
+interpolates the variable server-side on every plan. Fully custom HTML
+notification templates are a Business-tier feature, so the email body keeps
+Formspree's default layout.
+
+An empty `NEXT_PUBLIC_SITE_URL` must not reach `new URL()`. `src/lib/site-url.ts`
+treats blank or whitespace-only values as unset; a bare `??` fallback let `""`
+through and crashed every route.
+
 ## Sharing and discovery
 
 - `src/app/opengraph-image.tsx` draws the share card from the design tokens
