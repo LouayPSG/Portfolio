@@ -125,6 +125,12 @@ through and crashed every route.
   `http://localhost:3000`; the sitemap and robots file use the same origin.
 - Case studies set their own canonical URL, and may set `caseStudy.image` once
   a real share image exists.
+- `src/lib/structured-data.ts` emits a `Person` graph site-wide and a
+  `CreativeWork` per case study. Only published facts are included; projects are
+  not marked up as rated apps because they carry no verified ratings.
+- `apple-icon.tsx` and `manifest.ts` derive from the same four-dot geometry as
+  `icon.svg`. The sitemap's `lastModified` uses `site.updated`, which is bumped
+  on content review, so the route stays static.
 
 ## Accessibility & motion
 

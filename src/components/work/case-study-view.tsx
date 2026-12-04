@@ -15,6 +15,7 @@ import {
   type ProjectVisual as ProjectVisualKind,
 } from "@/content/projects";
 import { cn } from "@/lib/utils";
+import { caseStudyJsonLd, jsonLdScript } from "@/lib/structured-data";
 
 const caseProjects = publicProjects.filter((project) => project.caseStudy);
 
@@ -82,8 +83,16 @@ export function CaseStudyView({ slug }: { slug: string }) {
   const currentIndex = caseProjects.findIndex((entry) => entry.slug === project.slug);
   const nextProject = caseProjects[(currentIndex + 1) % caseProjects.length];
 
+  const jsonLd = caseStudyJsonLd(project.slug);
+
   return (
     <article>
+      {jsonLd ? (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: jsonLdScript(jsonLd) }}
+        />
+      ) : null}
       <header className="relative overflow-hidden border-b border-line">
         <div aria-hidden="true" className={`absolute inset-0 -z-10 ${accent.glow}`} />
 

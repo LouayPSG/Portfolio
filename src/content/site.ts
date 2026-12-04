@@ -18,6 +18,8 @@ export const site = {
     en: "/cv/louay-ben-ali-cv-en.pdf",
     fr: "/cv/louay-ben-ali-cv-fr.pdf",
   },
+  /** Last content review. Bumped when the case studies or profile change. */
+  updated: "2026-12-04",
   locale: "en",
   nav: [
     { label: "Work", href: "/#work", section: "work" },
@@ -35,6 +37,7 @@ export const site = {
   linkedin: string;
   github: string;
   cv: { readonly en: string; readonly fr: string };
+  updated: string;
   locale: string;
   nav: readonly NavItem[];
 };

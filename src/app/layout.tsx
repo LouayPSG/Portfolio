@@ -6,6 +6,7 @@ import { SkipLink } from "@/components/layout/skip-link";
 import { site } from "@/content/site";
 import { inter, jetbrainsMono, spaceGrotesk } from "@/lib/fonts";
 import { siteUrl } from "@/lib/site-url";
+import { jsonLdScript, personJsonLd } from "@/lib/structured-data";
 
 import "./globals.css";
 
@@ -21,6 +22,8 @@ export const metadata: Metadata = {
   applicationName: site.name,
   authors: [{ name: site.name }],
   creator: site.name,
+  alternates: { canonical: "/" },
+  manifest: "/manifest.webmanifest",
   openGraph: {
     type: "website",
     locale: "en_US",
@@ -35,6 +38,11 @@ export const metadata: Metadata = {
     title: `${site.name} — ${site.role}`,
     description,
     images: ["/opengraph-image"],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: { index: true, follow: true, "max-image-preview": "large" },
   },
 };
 
@@ -51,6 +59,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${spaceGrotesk.variable} ${inter.variable} ${jetbrainsMono.variable}`}
     >
       <body className="flex min-h-dvh flex-col bg-canvas font-sans text-fg antialiased">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: jsonLdScript(personJsonLd()) }}
+        />
         <SkipLink />
         <SiteHeader />
         <main id="main-content" tabIndex={-1} className="flex-1 focus:outline-none">
